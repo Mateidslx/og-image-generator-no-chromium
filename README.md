@@ -1,0 +1,31 @@
+# OG Image Generator Without Chromium (1200x630 PNG & SVG)
+
+Zero-Puppeteer starter kit & Python CLI for generating crisp **1200×630 Open Graph social cards** in **Next.js**, **Astro**, **CI pipelines**, and static blogs using [Dynamic OG Image & Social Card Generator API](https://rapidapi.com/MateiDeSaintLeger/api/dynamic-og-image-social-card-generator-api) (free tier available).
+
+## Why Skip Headless Chrome?
+- **No cold starts** (~100 ms deterministic rendering)
+- **Zero Chromium / font crashes** on serverless hosts
+- **5 tuned editorial presets**: `editorial-light`, `obsidian-dev`, `saas-clean`, `changelog`, `quote`
+
+## Quickstart (Python CLI — stdlib only)
+
+```bash
+export RAPIDAPI_KEY="YOUR_RAPIDAPI_KEY"
+python3 og_card_cli.py \
+  --title "Ship Open Graph Cards Without Puppeteer" \
+  --subtitle "Sub-100ms 1200x630 PNG & SVG previews" \
+  --template obsidian-dev \
+  --out social-card.png
+```
+
+## Next.js App Router & Astro
+- Next.js route handler: [`examples/nextjs-route.ts`](examples/nextjs-route.ts)
+- Astro / Node.js 18+ helper: [`examples/astro-og.mjs`](examples/astro-og.mjs)
+
+## Companion DevOps & SEO APIs (Free Tiers Included)
+- **[SSL Certificate, DNS & Domain Health Monitor API](https://rapidapi.com/MateiDeSaintLeger/api/ssl-certificate-dns-domain-health-monitor-api)** — live TLS expiry, Cloudflare DoH DNS, SPF/DMARC score (0–100)
+- **[Link Preview, OpenGraph & SEO Meta Extractor API](https://rapidapi.com/MateiDeSaintLeger/api/link-preview-opengraph-seo-meta-extractor-api)** — SSRF-safe OpenGraph, Twitter Card, JSON-LD & SEO audit
+- **[All 18 Deterministic APIs Portal](https://kai-docs.kai-apis.workers.dev)** | **[GitHub Starters](https://github.com/Mateidslx/kai-apis-starters)**
+
+## License
+MIT
