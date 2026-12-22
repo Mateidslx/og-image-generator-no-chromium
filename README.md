@@ -27,5 +27,12 @@ python3 og_card_cli.py \
 - **[Link Preview, OpenGraph & SEO Meta Extractor API](https://rapidapi.com/MateiDeSaintLeger/api/link-preview-opengraph-seo-meta-extractor-api)** — SSRF-safe OpenGraph, Twitter Card, JSON-LD & SEO audit
 - **[All 18 Deterministic APIs Portal](https://kai-docs.kai-apis.workers.dev)** | **[GitHub Starters](https://github.com/Mateidslx/kai-apis-starters)**
 
+## Ecosystem & Benchmarks
+
+- **Official MCP Registry**: `io.github.Mateidslx/mcp-ai-guardrails-server` ([Registry API](https://registry.modelcontextprotocol.io/v0/servers?search=mcp-ai-guardrails-server))
+- **Glama Listing (rated B)**: [Inspect & test tools online](https://glama.ai/mcp/servers/Mateidslx/mcp-ai-guardrails-server)
+- **Live Benchmarks (111 ms Zero-Chromium OG + 9 MCP Guardrails)**: [Read on DEV.to](https://dev.to/mateidslx/how-i-built-a-zero-chromium-dynamic-og-image-api-111-ms-9-deterministic-mcp-guardrails-for-ai-3o05)
+- **All 18 APIs (Free Tiers on RapidAPI)**: [Developer Portal](https://kai-docs.kai-apis.workers.dev) · [Interactive Catalog](https://mateidslx.github.io/kai-apis-starters/)
+
 ## License
 MIT
