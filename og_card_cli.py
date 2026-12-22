@@ -8,6 +8,7 @@ import json
 import os
 from pathlib import Path
 import sys
+import urllib.error
 import urllib.request
 
 HOST = "dynamic-og-image-social-card-generator-api.p.rapidapi.com"
@@ -41,12 +42,22 @@ def generate_card(title: str, subtitle: str, tag: str, brand: str, template: str
         },
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", errors="replace")[:300]
+        raise SystemExit(f"API error HTTP {exc.code}: {detail}") from exc
+    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
+        raise SystemExit(f"Request failed: {exc}") from exc
 
     if endpoint.endswith("svg"):
+        if "svg_xml" not in data:
+            raise SystemExit("Unexpected API response: missing svg_xml")
         out_path.write_text(data["svg_xml"], encoding="utf-8")
     else:
+        if "image_base64" not in data:
+            raise SystemExit("Unexpected API response: missing image_base64")
         out_path.write_bytes(base64.b64decode(data["image_base64"]))
     print(f"Saved {out_path} ({data.get('render_ms')} ms)")
 
