@@ -55,3 +55,12 @@ Need a cacheable PNG directly in `<meta property="og:image">` or Markdown? Call 
 
 ## License
 MIT
+
+---
+
+## Related Production Tools (Free Tiers Included)
+
+- **MCP Server on PyPI (`uvx mcp-ai-guardrails` v0.4.0):** 10 deterministic guardrails for Claude Desktop, Cursor & Windsurf — [PyPI](https://pypi.org/project/mcp-ai-guardrails/) · [GitHub](https://github.com/Mateidslx/mcp-ai-guardrails-server) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=mcp-ai-guardrails)
+- **Sub-60ms Disposable Email & Trial-Abuse Blocker:** 12,729+ burner domains + live DoH MX/SPF/DMARC — [Starters](https://github.com/Mateidslx/disposable-email-blocker-starter) · [Writeup](https://dev.to/mateidslx/how-i-built-a-sub-60ms-disposable-email-trial-abuse-blocker-on-cloudflare-workers-12729-domains-22l6)
+- **Zero-Chromium A4 Invoice PDF & SEPA QR API:** ~35ms exact Decimal math, EU VAT — [Starters](https://github.com/Mateidslx/zero-chromium-invoice-pdf-starter)
+- **Zero-Key Browser Sandbox (7 live tools, no signup):** [kai-docs.kai-apis.workers.dev](https://kai-docs.kai-apis.workers.dev/)
