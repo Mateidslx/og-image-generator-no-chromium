@@ -12,7 +12,7 @@ Zero-Puppeteer starter kit & Python CLI for generating crisp **1200×630 Open Gr
 | ![obsidian-dev](assets/card-obsidian-dev.png) | ![editorial-light](assets/card-editorial-light.png) | ![saas-clean](assets/card-saas-clean.png) |
 
 ## Why Skip Headless Chrome?
-- **No cold starts** (~100 ms deterministic rendering)
+- **No cold starts** (~135–171 ms 2× supersampled Pillow rendering)
 - **Zero Chromium / font crashes** on serverless hosts
 - **5 tuned editorial presets**: `editorial-light`, `obsidian-dev`, `saas-clean`, `changelog`, `quote`
 
@@ -27,6 +27,16 @@ python3 og_card_cli.py \
   --out social-card.png
 ```
 
+## Direct `<img>` / `og:image` GET Endpoint (`GET /v2/og/image`)
+
+Need a cacheable PNG directly in `<meta property="og:image">` or Markdown? Call `GET /v2/og/image` with query parameters (`title`, `subtitle`, `template`, `tag`, `brand`):
+
+```html
+<img src="https://dynamic-og-image-social-card-generator-api.p.rapidapi.com/v2/og/image?title=Zero-Chromium+OG+Cards&template=obsidian-dev" width="1200" height="630" alt="OG Card" />
+```
+
+**[Try the Live Interactive 1200×630 OG Studio (Zero-Cost Browser Export) →](https://kai-docs.kai-apis.workers.dev/#og-studio)**
+
 ## Next.js App Router & Astro
 - Next.js route handler: [`examples/nextjs-route.ts`](examples/nextjs-route.ts)
 - Astro / Node.js 18+ helper: [`examples/astro-og.mjs`](examples/astro-og.mjs)
@@ -39,7 +49,7 @@ python3 og_card_cli.py \
 ## Ecosystem & Benchmarks
 
 - **Official MCP Registry**: `io.github.Mateidslx/mcp-ai-guardrails-server` ([Registry API](https://registry.modelcontextprotocol.io/v0/servers?search=mcp-ai-guardrails-server))
-- **Glama Listing (rated B)**: [Inspect & test tools online](https://glama.ai/mcp/servers/Mateidslx/mcp-ai-guardrails-server)
+- **Glama Listing (rated A)**: [Inspect & test tools online](https://glama.ai/mcp/servers/Mateidslx/mcp-ai-guardrails-server)
 - **Live Benchmarks (111 ms Zero-Chromium OG + 9 MCP Guardrails)**: [Read on DEV.to](https://dev.to/mateidslx/how-i-built-a-zero-chromium-dynamic-og-image-api-111-ms-9-deterministic-mcp-guardrails-for-ai-3o05)
 - **All 18 APIs (Free Tiers on RapidAPI)**: [Developer Portal](https://kai-docs.kai-apis.workers.dev) · [Interactive Catalog](https://mateidslx.github.io/kai-apis-starters/)
 
