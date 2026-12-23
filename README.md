@@ -2,6 +2,15 @@
 
 Zero-Puppeteer starter kit & Python CLI for generating crisp **1200×630 Open Graph social cards** in **Next.js**, **Astro**, **CI pipelines**, and static blogs using [Dynamic OG Image & Social Card Generator API](https://rapidapi.com/MateiDeSaintLeger/api/dynamic-og-image-social-card-generator-api) (free tier available).
 
+
+**[Try Free in RapidAPI Playground (No Credit Card) →](https://rapidapi.com/MateiDeSaintLeger/api/dynamic-og-image-social-card-generator-api/playground)**
+
+### Live API Output Previews (`1200×630` PNG, Zero Chromium)
+
+| `obsidian-dev` | `editorial-light` | `saas-clean` |
+| :---: | :---: | :---: |
+| ![obsidian-dev](assets/card-obsidian-dev.png) | ![editorial-light](assets/card-editorial-light.png) | ![saas-clean](assets/card-saas-clean.png) |
+
 ## Why Skip Headless Chrome?
 - **No cold starts** (~100 ms deterministic rendering)
 - **Zero Chromium / font crashes** on serverless hosts
